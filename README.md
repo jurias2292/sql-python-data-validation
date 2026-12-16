@@ -12,3 +12,15 @@ sql-python-data-validation/
 │   └── validation_library.sql
 └── python/
     └── validator.py
+
+pip install -r requirements.txt
+
+import pandas as pd
+from python.validator import profile_dataframe, standardize_strings, normalize_phone_e164
+
+df = pd.read_csv("sample_partners.csv")
+df = standardize_strings(df, cols=["company_name", "domain"])
+df = normalize_phone_e164(df, phone_col="contact_phone")
+
+report = profile_dataframe(df, key_cols=["entity_id"])
+print(report.missing_summary)
