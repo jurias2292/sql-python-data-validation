@@ -1,0 +1,10 @@
+SQL Validation & Profiling Library (sql/validation_library.sql)
+ANSI / Postgres / T-SQL-compatible diagnostic queries for investigating unfamiliar production tables:
+
+-  Table Completeness & Null Audit: Calculates row counts, distinct entity counts, and null percentages across key identifiers.
+
+- Duplicate & Entity Collision Detection: Clusters records sharing phone numbers, domains, or tax IDs to uncover linked accounts.
+
+- Referential Integrity & Orphan Check: Identifies event records tied to unregistered or missing partner IDs.
+
+- Temporal Anomaly & Velocity Spike Detection: Uses rolling 14-day window functions (AVG and STDEV) to flag traffic spikes exceeding 3 standard deviations above baseline.
