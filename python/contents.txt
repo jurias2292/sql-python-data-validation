@@ -1,0 +1,12 @@
+Python Data Cleaning & QA Module (python/validator.py)
+Reusable pandas and numpy utilities built with type hints and structured reporting:
+
+- profile_dataframe(): Generates a ValidationReport summarizing missingness, data types, cardinality, and key duplicates.
+
+- standardize_strings(): Normalizes whitespace, casing, and common null tokens (N/A, null, unknown) prior to entity matching.
+
+- normalize_phone_e164(): Strips formatting, validates digit length, and standardizes phone numbers to E.164 format.
+
+- detect_iqr_outliers(): Flags numeric anomalies using the Interquartile Range (IQR) method and returns per-column counts.
+
+- validate_schema_and_rules(): Verifies required schema columns and enforces regex pattern rules across string fields.
